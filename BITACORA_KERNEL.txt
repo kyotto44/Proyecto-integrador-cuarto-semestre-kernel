@@ -242,6 +242,17 @@ Repo: https://github.com/kyotto44/Proyecto-integrador-cuarto-semestre-kernel
   "Olvidé mi contraseña" en el login, pero esa opción no está
   en la página.
 
+- Se actualizó el manual de usuario con lo que hace hoy la
+  página: ya no menciona NexDesk ni localhost (trae la dirección
+  publicada y el aviso de que Render tarda en despertar), la
+  tabla de módulos incluye Equipos, el cliente registra su
+  computador en Equipos y lo elige al reportar, el administrador
+  tiene la sección "Gestionar equipos", y "Olvidé mi contraseña"
+  ahora dice que se pide a un administrador. Se conservó el
+  formato original; el documento sigue teniendo 6 páginas.
+  Funciona: Word lo abre sin errores y se revisó el PDF página
+  por página.
+
 PENDIENTE
 - Probar los cambios del 18/11 entrando con Sofía en la página
   publicada (https://kernellab-hazel.vercel.app).

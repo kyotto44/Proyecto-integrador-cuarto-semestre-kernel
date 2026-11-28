@@ -26,3 +26,10 @@ Thumbs.db
 
 # Archivo vacío generado por error en la raíz
 /package-lock.json
+
+# Presentaciones (se entregan aparte)
+*.pptx
+
+# Espacio de trabajo local de la extensión de Postman (apunta a rutas viejas)
+/.postman/
+/postman/
